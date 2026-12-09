@@ -3,7 +3,7 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 
 # حط التوكن بتاعك جوه علامات التنصيص أو في Secrets
-BOT_TOKEN = os.getenv("BOT_TOKEN", "حط_التوكن_بتاعك_هنا")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9248560081:AAFydyZe53LSV2VtjsG-H6IaYi-bkuhSMWQ")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
